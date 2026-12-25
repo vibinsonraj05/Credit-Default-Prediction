@@ -19,3 +19,5 @@ frontend/frontend/dist/
 
 # Keep the existing local-data exclusion
 backend/local_data/dummy_user_credentials.csv
+backend/local_data/*credentials*.csv
+**/dummy_user_credentials.csv

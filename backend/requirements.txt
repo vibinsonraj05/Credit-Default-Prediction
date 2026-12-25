@@ -1,0 +1,8 @@
+Flask>=3.0,<4
+Flask-Cors>=4,<6
+gunicorn>=22,<24
+imbalanced-learn>=0.12,<1
+joblib>=1.3,<2
+numpy>=1.24,<3
+pandas>=2.0,<3
+scikit-learn>=1.3,<2
