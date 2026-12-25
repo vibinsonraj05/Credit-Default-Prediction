@@ -1,1 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build output
+frontend/frontend/dist/
+**/dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Keep the existing local-data exclusion
 backend/local_data/dummy_user_credentials.csv
