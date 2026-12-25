@@ -297,6 +297,6 @@ GitHub: [https://github.com//vibinsonraj05](https://github.com/vibinsonraj05)
 
 ---
 
-\<p align="center">
+
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
+
