@@ -170,38 +170,6 @@ The models are evaluated using:
 
 These metrics help assess the model's ability to distinguish between customers who default and those who do not.
 
-## 🏗️ Project Structure
-
-```text
-Credit-Default-Prediction/
-│
-├── backend/
-│   └── app.py
-│
-├── dataset/
-│   └── cleaned_credit_data.csv
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   ├── package.json
-│   └── ...
-│
-├── test_dataset.py
-├── data_analysis.py
-├── data_preprocessing.py
-├── eda_analysis.py
-├── train_model.py
-├── model_evaluation.py
-├── smote_model.py
-├── threshold_tuning.py
-├── predict_customer.py
-│
-├── backend_model.pkl
-├── smote_model.pkl
-├── .gitignore
-└── README.md
-```
 
 ## ⚙️ Installation and Setup
 
