@@ -1,8 +1,18 @@
 # 💳 Credit Default Prediction
 
-\<p align="center">   \<img src="public/image.png" alt="Financial Analytics Dashboard" width="100%" /> \</p>
+<p align="center">
+  <img
+    src="frontend/frontend/public/image.png"
+    alt="Credit Default Prediction Dashboard"
+    width="100%"
+  />
+</p>
 
-\<p align="center">   \<b>Machine Learning Based Credit Risk Prediction System\</b> \</p>
+<h1 align="center">💳 Credit Default Prediction</h1>
+
+<p align="center">
+  Machine Learning Based Credit Risk Prediction System
+</p>
 
 
 
