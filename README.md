@@ -1,16 +1,10 @@
 # 💳 Credit Default Prediction
 
-\<p align="center">   \<img src="[https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1400](https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1400)" alt="Financial Analytics Dashboard" width="100%" /> \</p>
+\<p align="center">   \<img src="public/image.png" alt="Financial Analytics Dashboard" width="100%" /> \</p>
 
 \<p align="center">   \<b>Machine Learning Based Credit Risk Prediction System\</b> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-Vite-61DAFB?logo=react](https://img.shields.io/badge/React-Vite-61DAFB?logo=react)" />
-&#x20; \<img src="[https://img.shields.io/badge/Flask-Backend-black?logo=flask](https://img.shields.io/badge/Flask-Backend-black?logo=flask)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?logo=scikitlearn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?logo=scikitlearn)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Development-success](https://img.shields.io/badge/Status-Development-success)" />
-\</p>
+
 
 ## 📌 Project Overview
 
