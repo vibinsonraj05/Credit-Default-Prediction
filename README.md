@@ -8,7 +8,7 @@
   />
 </p>
 
-<h1 align="center">💳 Credit Default Prediction</h1>
+
 
 <p align="center">
   Machine Learning Based Credit Risk Prediction System
